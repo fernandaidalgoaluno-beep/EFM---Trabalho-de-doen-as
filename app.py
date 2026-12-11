@@ -14,7 +14,7 @@ st.set_page_config(
     layout="wide"
 )
 
-PASTA_GOLD = Path("Gold")
+PASTA_GOLD = Path(__file__).resolve().parent / "Gold"
 
 # ==========================================
 # CARREGAMENTO DOS DADOS
